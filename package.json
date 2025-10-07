@@ -1,0 +1,35 @@
+{
+  "name": "arivpay-signup-tests",
+  "version": "1.0.0",
+  "description": "Playwright tests for ArivPay signup process",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:signup": "npx playwright test signup-flow.spec.ts",
+    "test:validation": "npx playwright test validation-tests.spec.ts",
+    "test:navigation": "npx playwright test navigation-tests.spec.ts",
+    "test:errors": "npx playwright test error-scenarios.spec.ts",
+    "test:accessibility": "npx playwright test accessibility-tests.spec.ts",
+    "test:debug": "npx playwright test --debug",
+    "test:headed": "npx playwright test --headed",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:mobile": "npx playwright test --project=mobile-chrome",
+    "test:report": "npx playwright show-report",
+    "playwright:install": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^20.19.19",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "arivpay"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  }
+}
